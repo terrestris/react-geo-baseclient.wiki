@@ -1,11 +1,11 @@
 Der react-geo-baseclient soll umgebaut werden.
 Nach einer Besprechung mit JW, DK und KV soll dies wie folgt aussehen:
 
-### komponenten
+### Komponenten
 - die gute kommen nach react-geo
 - die schlechte kommen in eine "toolbox" gist/repo
 
-### configs
+### Configs
 Die extrahierbaren configs kommen soweit möglich in ein eigenes "terrestris-configs" repo. Name TBD.
 - webpack
 - babel
