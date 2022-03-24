@@ -30,9 +30,9 @@ Sowohl bei Models als auch bei den Service und Controller Methoden gibt es vermu
   - ~jest~
   - ~editorconfig~
   - ~babel~
-  - ~eslint~ -> terrestris-eslint-plugin
+  - ~eslint~ -> (siehe [hier](https://github.com/terrestris/eslint-config-typescript))
   - ~tsconfig~
-- SHOGun-Client/SHOGun-Util
+- SHOGun-Client/SHOGun-Util (siehe [hier](https://github.com/terrestris/shogun-util))
   - Services
   - Models
   - Parser (SHOGun-Boot)
