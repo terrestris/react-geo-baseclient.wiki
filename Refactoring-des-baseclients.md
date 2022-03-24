@@ -32,6 +32,7 @@ Sowohl bei Models als auch bei den Service und Controller Methoden gibt es vermu
   - ~babel~
   - ~eslint~ -> (siehe [hier](https://github.com/terrestris/eslint-config-typescript))
   - ~tsconfig~
+  - Template-Projekt und Dokumentation im Handbuch
 - SHOGun-Client/SHOGun-Util (siehe [hier](https://github.com/terrestris/shogun-util))
   - Services
   - Models
