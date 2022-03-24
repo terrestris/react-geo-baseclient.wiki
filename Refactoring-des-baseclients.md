@@ -21,3 +21,20 @@ Sowohl bei Models als auch bei den Service und Controller Methoden gibt es vermu
 
 ### Statemanagement
 - sämtliche Abhängigkeiten zum AppState-Management (redux) werden entfernt und sind zukünftig 100% Projektsache
+
+### Roadmap
+
+1. Konfigurationen
+  - Webpack
+    - Modul für SHOGun Authentication / Proxy
+  - ~jest~
+  - ~editorconfig~
+  - ~babel~
+  - ~eslint~ -> terrestris-eslint-plugin
+  - ~tsconfig~
+1. SHOGun-Client/SHOGun-Util
+  - Services
+  - Models
+  - Parser (SHOGun-Boot)
+1. Auslagerung der Komponenten
+  - State-Management raus, z.B. Abhängigkeit zu redux lösen
