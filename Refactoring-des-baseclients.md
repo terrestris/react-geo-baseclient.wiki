@@ -24,7 +24,7 @@ Sowohl bei Models als auch bei den Service und Controller Methoden gibt es vermu
 
 ### Roadmap
 
-1. Konfigurationen
+- Konfigurationen
   - Webpack
     - Modul für SHOGun Authentication / Proxy
   - ~jest~
@@ -32,9 +32,9 @@ Sowohl bei Models als auch bei den Service und Controller Methoden gibt es vermu
   - ~babel~
   - ~eslint~ -> terrestris-eslint-plugin
   - ~tsconfig~
-1. SHOGun-Client/SHOGun-Util
+- SHOGun-Client/SHOGun-Util
   - Services
   - Models
   - Parser (SHOGun-Boot)
-1. Auslagerung der Komponenten
+- Auslagerung der Komponenten
   - State-Management raus, z.B. Abhängigkeit zu redux lösen
